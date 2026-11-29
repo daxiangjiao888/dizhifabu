@@ -2,12 +2,12 @@
 ==
 ------
 ## :star: :point_right: 【大陆最新可用地址】 ：
-## https://91fby.91jq616.com:16888
-## https://91fby.91jq616.com:17888
-## https://91fby.91jq616.com:18888
-## https://91fby.91jq617.com:16888
-## https://91fby.91jq617.com:17888
-## https://91fby.91jq617.com:18888
+## https://91fby.91jq618.com:16888
+## https://91fby.91jq618.com:17888
+## https://91fby.91jq618.com:18888
+## https://91fby.91jq619.com:16888
+## https://91fby.91jq619.com:17888
+## https://91fby.91jq619.com:18888
 
 
 紧急提醒！近期非法劫持跳转等活动频发
